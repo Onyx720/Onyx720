@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey folks, I'm Onyx720 💻
 
-<!--
-**Onyx720/Onyx720** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hobbyist developer · Python & SQL
 
-Here are some ideas to get you started:
+> Sup. Frontend developer, Java enjoyer. Into reading and swimming. Learning Catalan.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** `Rust & Linux` · `Python & Flask` · `Python & Django` · `Java` · `Go & Docker` · `PHP`
+
+### A few things about me
+
+- 🌱 Learning Catalan and German
+- 🎯 Interested in side projects and type systems
+
+### Currently
+
+- 🔨 Building a tool that scratches my own itch
+- 🧪 Exploring testing
